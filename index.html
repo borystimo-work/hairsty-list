@@ -20,11 +20,11 @@
 
    <!--todo Google Fonts -->
 
-   <link href="https://fonts.googleapis.com/css?family=Lexend+Deca:regular&display=swap&_v=20241229195403" rel="stylesheet">
-   <link href="https://fonts.googleapis.com/css?family=DM+Sans:regular,500,700&display=swap&_v=20241229195403" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css?family=Lexend+Deca:regular&display=swap&_v=20260126122716" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css?family=DM+Sans:regular,500,700&display=swap&_v=20260126122716" rel="stylesheet">
 
 
-   <link rel="stylesheet" href="css/style.min.css?_v=20241229195403">
+   <link rel="stylesheet" href="css/style.min.css?_v=20260126122716">
    <title>hairstyle</title>
 
 </head>
@@ -33,14 +33,14 @@
 
    <div class="wrapper">
 
-      <!--=================================HEADER=====================================-->
+      <!-- HEADER -->
 
       <header class="header" id="header">
    <div class="header__container">
 
       <!-- Кнопка для меню бургера -->
 
-      <button class="icon-menu" type="button">
+      <button class="icon-menu" aria-label="menu burger" type="button">
          <span></span>
       </button>
 
@@ -51,7 +51,7 @@
                <ul class="menu__list">
                   <li class="menu__item">
                      <a data-goto-url="index.html" data-goto-section=".main" class="menu__link" href="#">Menus</a>
-                     <!-- -------------------------sub-menu-------------------------------- -->
+                     <!-- sub-menu -->
                      <div class="menu__arrows">
                         <span class="menu__arrow"></span>
                      </div>
@@ -78,13 +78,9 @@
                            <a data-goto-url="index.html" data-goto-section=".gallery" href="#"
                               class="menu__sub-link">gallery</a>
                         </li>
-
-
-
                      </ul>
-                     <!-- ------------------------/sub-menu-------------------------------- -->
                   </li>
-
+                  <!-- /sub-menu -->
                   <li class="menu__item">
                      <a class="menu__link" href="#">About & Careers</a>
                   </li>
@@ -104,7 +100,6 @@
          </a>
       </div>
 
-      <!-- <div class="header__link-box"></div> -->
       <a href="#" class="link">Book an Appoitment</a>
 
    </div>
@@ -113,22 +108,12 @@
 
 
 
-
-   <!-- Раскоментувати, якщо використовуєтсья loader для light dark theme -->
-   <!-- <div id="loader" class="loader"> -->
-   <!-- Лоадер. Можно использовать иконку, текст или CSS-анимацию -->
-   <!-- <div class="spinner"></div>
-   </div> -->
-
-
 </header>
+      <!-- /HEADER -->
 
-      <!--=================================/HEADER=====================================-->
-      <!--=================================main-section=====================================-->
-
+      <!-- main-section -->
 
       <main class="page">
-         <!--=================================main-section=====================================-->
 
          <section class="page__main main" id="main">
             <div class="main__container">
@@ -140,16 +125,16 @@
 
                   <div class="main__box">
                      <div class="main__girl-box">
-                        <picture><source srcset="img/main/girl.webp" type="image/webp"><img src="img/main/girl.png" class="main__girl" alt="image"></picture>
+                        <picture><source srcset="img/main/girl.webp" type="image/webp"><img loading="lazy" src="img/main/girl.jpg" class="main__girl" alt="image"></picture>
                      </div>
-                     <img src="img/main/decor01.svg" class="main__decor-green" alt="image">
-                     <img src="img/main/decor02.svg" class="main__decor-bottom" alt="image">
-                     <img src="img/main/decor03.svg" class="main__decor-top" alt="image">
+                     <img loading="lazy" src="img/main/decor01.svg" class="main__decor-green" alt="image">
+                     <img loading="lazy" src="img/main/decor02.svg" class="main__decor-bottom" alt="image">
+                     <img loading="lazy" src="img/main/decor03.svg" class="main__decor-top" alt="image">
                   </div>
 
 
                   <div class="main__eye">
-                     <picture><source srcset="img/main/eye.webp" type="image/webp"><img src="img/main/eye.png" alt="image"></picture>
+                     <picture><source srcset="img/main/eye.webp" type="image/webp"><img loading="lazy" src="img/main/eye.png" alt="image"></picture>
                      <div class="main__text text">
                         <p>
                            Debonaire is natural product-based, hair design & boutique.
@@ -162,7 +147,8 @@
 
             </div>
          </section>
-         <!--============================focused==========================================-->
+
+         <!-- focused -->
          <section class="page__focused focused" id="focused">
             <div class="focused__container">
                <div class="focused__items">
@@ -170,9 +156,9 @@
                   <div class="focused__box-girl">
 
                      <div class="focused__girl">
-                        <picture><source srcset="img/focused/girl.webp" type="image/webp"><img class="focused__girl-img" src="img/focused/girl.jpg" alt="image"></picture>
+                        <picture><source srcset="img/focused/girl.webp" type="image/webp"><img loading="lazy" class="focused__girl-img" src="img/focused/girl.jpg" alt="image"></picture>
                      </div>
-                     <img class="focused__girl-decor" src="img/focused/girl-decor.svg" alt="image">
+                     <img loading="lazy" class="focused__girl-decor" src="img/focused/girl-decor.svg" alt="image">
                   </div>
 
 
@@ -188,22 +174,22 @@
 
                   <div class="focused__box-branch">
                      <div class="focused__branch">
-                        <picture><source srcset="img/focused/branch.webp" type="image/webp"><img class="focused__branch-img" src="img/focused/branch.jpg" alt="image"></picture>
+                        <picture><source srcset="img/focused/branch.webp" type="image/webp"><img loading="lazy" class="focused__branch-img" src="img/focused/branch.jpg" alt="image"></picture>
                      </div>
-                     <img class="focused__branch-decor" src="img/focused/branch-decor.svg" alt="image">
+                     <img loading="lazy" class="focused__branch-decor" src="img/focused/branch-decor.svg" alt="image">
                   </div>
 
                </div>
             </div>
          </section>
-         <!--===========================task===========================================-->
+         <!-- task -->
          <section class="page__task task" id="task">
             <div class="task__items">
                <div class="task__box-girl">
                   <div class="task__girl">
-                     <picture><source srcset="img/task/girl-bw.webp" type="image/webp"><img class="task__girl-img" src="img/task/girl-bw.jpg" alt="image"></picture>
+                     <picture><source srcset="img/task/girl-bw.webp" type="image/webp"><img loading="lazy" class="task__girl-img" src="img/task/girl-bw.jpg" alt="image"></picture>
                   </div>
-                  <img class="task__girl-decor" src="img/task/girl-bw-decor.svg" alt="image">
+                  <img loading="lazy" class="task__girl-decor" src="img/task/girl-bw-decor.svg" alt="image">
                </div>
                <div class="task__header header-task header-block">
                   <h2 class="header-task__title header-block__title header-block__title-big">
@@ -220,21 +206,21 @@
 
 
                <div class="task__hair-dryer">
-                  <picture><source srcset="img/task/hair-dryer.webp" type="image/webp"><img src="img/task/hair-dryer.jpg" alt="image"></picture>
+                  <picture><source srcset="img/task/hair-dryer.webp" type="image/webp"><img loading="lazy" src="img/task/hair-dryer.jpg" alt="image"></picture>
                </div>
 
                <div class="task__hair">
                   <div class="task__content">
                      <div class="task__hair-img-box">
-                        <picture><source srcset="img/task/hair.webp" type="image/webp"><img class="task__hair-img" src="img/task/hair.png" alt="image"></picture>
+                        <picture><source srcset="img/task/hair.webp" type="image/webp"><img loading="lazy" class="task__hair-img" src="img/task/hair.png" alt="image"></picture>
                      </div>
-                     <img class="task__hair-decor" src="img/task/hair-decor.svg" alt="image">
+                     <img loading="lazy" class="task__hair-decor" src="img/task/hair-decor.svg" alt="image">
                   </div>
 
                </div>
             </div>
          </section>
-         <!--===========================services===========================================-->
+         <!-- services -->
          <section class="page__services services" id="services">
             <div class="services__container">
                <div class="services__header header-services header-block">
@@ -246,34 +232,34 @@
 
                   <div class="services__black black-services">
                      <div class="black-services__img">
-                        <picture><source srcset="img/services/black-hair.webp" type="image/webp"><img src="img/services/black-hair.jpg" alt="image"></picture>
+                        <picture><source srcset="img/services/black-hair.webp" type="image/webp"><img loading="lazy" src="img/services/black-hair.jpg" alt="image"></picture>
                      </div>
-                     <h4 class="black-services__title title">Cut.</h4>
+                     <h3 class="black-services__title title">Cut.</h3>
                   </div>
 
                   <div class="services__purple purple-services">
-                     <h4 class="purple-services__title title">Color.</h4>
+                     <h3 class="purple-services__title title">Color.</h3>
 
                      <div class="purple-services__content">
                         <div class="purple-services__img">
-                           <picture><source srcset="img/services/purple-hair.webp" type="image/webp"><img src="img/services/purple-hair.jpg" alt="image"></picture>
+                           <picture><source srcset="img/services/purple-hair.webp" type="image/webp"><img loading="lazy" src="img/services/purple-hair.jpg" alt="image"></picture>
                         </div>
                         <div class="purple-services__header header-purple-services header-block">
-                           <h2 class="header-purple-services__title header-block__title">
+                           <h3 class="header-purple-services__title header-block__title">
                               We create a customized new look for you.
-                           </h2>
+                           </h3>
                         </div>
-                        <img class="purple-services__decor" src="img/services/decor-purple.svg" alt="image">
+                        <img loading="lazy" class="purple-services__decor" src="img/services/decor-purple.svg"
+                           alt="image">
                      </div>
 
                   </div>
 
                   <div class="services__brown brown-services">
                      <div class="brown-services__img-box">
-                        <picture><source srcset="img/services/brown-hair.webp" type="image/webp"><img class="brown-services__img" src="img/services/brown-hair.jpg" alt="image"></picture>
-
+                        <picture><source srcset="img/services/brown-hair.webp" type="image/webp"><img loading="lazy" class="brown-services__img" src="img/services/brown-hair.jpg" alt="image"></picture>
                      </div>
-                     <img class="brown-services__decor" src="img/services/decor-brown.svg" alt="image">
+                     <img loading="lazy" class="brown-services__decor" src="img/services/decor-brown.svg" alt="image">
                   </div>
                </div>
 
@@ -287,7 +273,7 @@
 
             </div>
          </section>
-         <!--===========================services===========================================-->
+         <!-- passion -->
          <section class="page__passion passion" id="passion">
             <div class="passion__container">
                <div class="passion__header header-passion header-block">
@@ -300,45 +286,43 @@
                   </div>
                </div>
             </div>
-            <picture><source srcset="img/passion/bg.webp" type="image/webp"><img class="passion__bg" src="img/passion/bg.jpg" alt="image"></picture>
+            <picture><source srcset="img/passion/bg.webp" type="image/webp"><img loading="lazy" class="passion__bg" src="img/passion/bg.jpg" alt="image"></picture>
          </section>
-         <!--======================================================================-->
+         <!-- gallery -->
          <div class="page__gallery gallery" id="gallery">
             <div class="gallery__container">
                <div class="gallery__items">
                   <div class="gallery__short-hair">
-                     <picture><source srcset="img/gallery/short-hair.webp" type="image/webp"><img src="img/gallery/short-hair.jpg" alt="image"></picture>
+                     <picture><source srcset="img/gallery/short-hair.webp" type="image/webp"><img loading="lazy" src="img/gallery/short-hair.jpg" alt="image"></picture>
                   </div>
 
                   <div class="gallery__girl-bw girl-bw-gallery">
                      <div class="girl-bw-gallery__content">
                         <div class="girl-bw-gallery__img-box">
-                           <picture><source srcset="img/gallery/girl-bw.webp" type="image/webp"><img class="girl-bw-gallery__img" src="img/gallery/girl-bw.jpg" alt="image"></picture>
-
+                           <picture><source srcset="img/gallery/girl-bw.webp" type="image/webp"><img loading="lazy" class="girl-bw-gallery__img" src="img/gallery/girl-bw.jpg" alt="image"></picture>
                         </div>
-                        <img class="girl-bw-gallery__brown-decor" src="img/gallery/girl-bw-brown-decor.svg"
+                        <img loading="lazy" class="girl-bw-gallery__brown-decor"
+                           src="img/gallery/girl-bw-brown-decor.svg" alt="image">
+                        <img loading="lazy" class="girl-bw-gallery__decor" src="img/gallery/girl-bw-decor.svg"
                            alt="image">
-                        <img class="girl-bw-gallery__decor" src="img/gallery/girl-bw-decor.svg" alt="image">
                         <a href="#" class="link">Book an Appoitment</a>
                      </div>
                   </div>
 
 
                   <div class="gallery__girl-smile">
-                     <picture><source srcset="img/gallery/girl-smile.webp" type="image/webp"><img src="img/gallery/girl-smile.jpg" alt="image"></picture>
+                     <picture><source srcset="img/gallery/girl-smile.webp" type="image/webp"><img loading="lazy" src="img/gallery/girl-smile.jpg" alt="image"></picture>
                   </div>
 
                </div>
             </div>
          </div>
-         <!--=================================main-section=====================================-->
       </main>
 
 
       
 
-      <!--=================================FOOTER=====================================-->
-
+      <!-- FOOTER -->
       <footer class="footer">
    <div class="footer__main main-footer">
 
@@ -416,8 +400,8 @@
 
 
 <!--? scroll-to-top buttton -->
-<button class="scroll-to-top">
-   <?xml version="1.0" encoding="UTF-8"?>
+<button aria-label="back to top" class="scroll-to-top">
+
    <svg xmlns="http://www.w3.org/2000/svg" class="back-to-top" viewBox="0 0 24 24" width="40" height="40">
       <!-- Синий круг -->
       <circle cx="12" cy="12" r="12" fill="var(--color-blue)" />
@@ -426,16 +410,13 @@
          fill="white" />
    </svg>
 </button>
-
-      <!--=================================/FOOTER=====================================-->
-
-
+      <!-- /FOOTER -->
    </div>
 
 
-   <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js?_v=20241229195403"></script> -->
-   <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js?_v=20241229195403"></script> -->
-   <script src="js/app.min.js?_v=20241229195403"></script>
+   <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js?_v=20260126122716"></script> -->
+   <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js?_v=20260126122716"></script> -->
+   <script src="js/app.min.js?_v=20260126122716"></script>
 </body>
 
 </html>

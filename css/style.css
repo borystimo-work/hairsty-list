@@ -1329,6 +1329,8 @@ button.swiper-pagination-bullet {
   -webkit-box-align: center;
       -ms-flex-align: center;
           align-items: center;
+  -webkit-transition: min-height 0.3s ease 0s;
+  transition: min-height 0.3s ease 0s;
 }
 
 .header__box-logo {
@@ -2218,9 +2220,9 @@ body._touch .menu__item._active .menu__arrow {
   position: relative;
   z-index: 3;
   overflow: hidden;
-  -ms-flex-preferred-size: 18.875rem;
-      flex-basis: 18.875rem;
-  aspect-ratio: 302/251;
+  -ms-flex-preferred-size: 18.9375rem;
+      flex-basis: 18.9375rem;
+  aspect-ratio: 303/251;
 }
 
 .gallery__girl-smile img {
@@ -2235,6 +2237,7 @@ body._touch .menu__item._active .menu__arrow {
   transition: -webkit-transform 0.5s ease 0s;
   transition: transform 0.5s ease 0s;
   transition: transform 0.5s ease 0s, -webkit-transform 0.5s ease 0s;
+  will-change: transform;
 }
 
 .girl-bw-gallery {
@@ -2931,12 +2934,6 @@ body._touch .menu__item._active .menu__arrow {
     fill: #E4405F;
   }
 
-  .main__girl:hover {
-    -webkit-transform: scale(1.1);
-        -ms-transform: scale(1.1);
-            transform: scale(1.1);
-  }
-
   .main__eye img:hover {
     -webkit-transform: scale(1.1);
         -ms-transform: scale(1.1);
@@ -3004,6 +3001,14 @@ body._touch .menu__item._active .menu__arrow {
   }
 
   .girl-bw-gallery__img:hover {
+    -webkit-transform: scale(1.1);
+        -ms-transform: scale(1.1);
+            transform: scale(1.1);
+  }
+}
+
+@media (any-hover: hover), (pointer: fine) {
+  html:not([data-fls-touch]) .main__girl-box:hover .main__girl {
     -webkit-transform: scale(1.1);
         -ms-transform: scale(1.1);
             transform: scale(1.1);
